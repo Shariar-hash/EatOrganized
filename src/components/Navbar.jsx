@@ -7,7 +7,7 @@ function Navbar() {
     <nav className="navbar">
       <div className="navbar-left">
         <Link to="/" className="logo">
-          <h2>Recipe & Meal Planner</h2>
+          <h2>EatOrganized</h2>
         </Link>
       </div>
 
